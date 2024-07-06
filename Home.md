@@ -7,7 +7,7 @@
 * > POST new superheroes
 * > PUT existing superheroes
 * > DELETE existing superheroes
-Superhero Class 
+# Superhero Class 
 * > ID 
 * > Name 
 * > firstName
